@@ -54,7 +54,7 @@
                 "open_issues": 30,
                 "owner": "neo4j",
                 "repo": "neo4j-javascript-driver",
-                "stars": 917,
+                "stars": 918,
                 "topics": [
                   "bolt",
                   "database",
@@ -1398,7 +1398,7 @@
             "open_issues": 0,
             "owner": "structr",
             "repo": "structr",
-            "stars": 829,
+            "stars": 828,
             "topics": [
               "backend",
               "backend-framework",
@@ -1774,7 +1774,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T06:53:28.238Z",
+    "last_updated": "2026-11-29T06:18:07.372Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Neo4j resources.",
