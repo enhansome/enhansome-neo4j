@@ -337,8 +337,8 @@
                     "id": 59779262,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T12:43:19Z",
-                    "open_issues": 16,
+                    "last_commit": "2026-11-30T05:03:27Z",
+                    "open_issues": 26,
                     "owner": "neo4j",
                     "repo": "neo4j-jdbc",
                     "stars": 155,
@@ -1774,7 +1774,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T06:18:07.372Z",
+    "last_updated": "2026-11-30T06:57:41.117Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Neo4j resources.",
